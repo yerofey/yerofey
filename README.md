@@ -1,10 +1,12 @@
 ## 👋 Hey, I'm Erofei
 
-I'm a Full Stack Engineer passionate about building thoughtful, secure, and scalable web applications.
+I'm a Software Engineer passionate about building thoughtful, secure, and scalable web applications.
 
-### Side Projects
+### My Projects
 
-- [**commit-by-ai (cba)**](https://github.com/yerofey/commit-by-ai) — a command-line tool to generate git commit messages using any AI model (via OpenRouter API).
-- [**cryptowallet-cli (cw)**](https://github.com/yerofey/cryptowallet-cli) — a command-line tool to generate cryptocurrency wallets with custom prefixes/suffixes. It supports multiple chains and works offline.
-- [**secred.link**](https://secred.link) — a privacy-first secret note service. Notes are encrypted in the browser, and the decryption key never touches the server.
-- [**timed.cc**](https://timed.cc) — a minimal cross-device sharing tool that lets you generate short-lived codes to open links on any device without login ([frontend](https://github.com/yerofey/timed.cc), [backend](https://github.com/yerofey/api.timed.cc)).
+- [**Chaos**](https://chaos.yerofey.dev/) — a browser arcade game where you chain combos and chase high scores through the streets of central Belgrade.
+- [**ClickPage**](https://clickpage.org/) — a privacy-first URL shortener with destination previews, QR codes, and aggregate click counts without visitor profiles.
+- [**LDGR**](https://ldgr.ltd/) — a digital asset ledger with a self-custodial wallet for sending, receiving, and swapping assets, plus a public transaction explorer.
+- [**Nottie**](https://nottie.org/) — a Chrome extension for attaching private notes to specific web pages and storing them locally on your device.
+- [**prvt**](https://prvt.su/) — a group calling app that lets anyone join through a room link without creating an account.
+- [**Secred**](https://secred.link) — a privacy-first secret note service. Notes are encrypted in the browser, and the decryption key never touches the server.
